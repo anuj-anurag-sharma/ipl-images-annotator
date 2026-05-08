@@ -66,7 +66,7 @@ export default function TeamAnnotator() {
   return (
     <div style={{ padding: '20px', fontFamily: 'system-ui, sans-serif', backgroundColor: '#f0f2f5', minHeight: '100vh' }}>
       <header style={{ marginBottom: '20px', display: 'flex', gap: '15px', alignItems: 'center', background: 'white', padding: '15px', borderRadius: '8px', boxShadow: '0 2px 4px rgba(0,0,0,0.1)' }}>
-        <h2 style={{ margin: 0, color: '#1a365d' }}>IPL Grid Annotator</h2>
+        <h2 style={{ margin: 0, color: '#1a365d' }}>IPL Images Annotator</h2>
         <input type="file" ref={fileInputRef} onChange={handleImageChange} style={{ display: 'none' }} accept="image/*" />
         
         <button onClick={() => fileInputRef.current.click()} style={btnStyle("#4a5568")}>Upload Image</button>
@@ -143,7 +143,7 @@ export default function TeamAnnotator() {
             </>
           ) : (
             <div style={{ display: 'flex', height: '100%', alignItems: 'center', justifyContent: 'center', color: '#666' }}>
-              Upload stadium image to start labeling
+              Upload image to start labeling
             </div>
           )}
         </div>
